@@ -1,0 +1,89 @@
+/* 🖼️ Background for the full page */
+body {
+
+}
+
+/* Main container card */
+.container {
+  max-width: 900px;
+  margin: auto;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  border-radius: 16px;
+  padding: 30px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+}
+
+/* Section block */
+.section,
+.sub-section {
+  border-radius: 12px;
+  margin-bottom: 20px;
+  background-color: #ffffff;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.07);
+  overflow: hidden;
+  transition: all 0.3s ease;
+}
+
+/* Header bars */
+.section-header,
+.sub-header {
+  padding: 18px 22px;
+  font-size: 18px;
+  font-weight: 600;
+  background-color: #2c3e50;
+  color: #ffffff;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  user-select: none;
+  transition: background-color 0.3s ease;
+  border-bottom: 1px solid #1f2a38;
+}
+
+.section-header:hover,
+.sub-header:hover {
+  background-color: #34495e;
+}
+
+/* Arrow icon rotation */
+.arrow {
+  font-size: 18px;
+  transition: transform 0.3s ease;
+  margin-left: 10px;
+}
+
+.collapsed .arrow {
+  transform: rotate(-90deg);
+}
+
+/* Content blocks */
+.section-content,
+.sub-content {
+  padding: 20px 24px;
+  display: block;
+  background-color: #f9fbfd;
+  color: #2c3e50;
+  font-size: 15.5px;
+  line-height: 1.6;
+  border-top: 1px solid #e0e6ed;
+}
+
+.collapsed .section-content,
+.collapsed .sub-content {
+  display: none;
+}
+
+/* Sub content highlight */
+.sub-content {
+  border-left: 4px solid #2980b9;
+  background-color: #eef4fa;
+  border-radius: 0 0 10px 10px;
+}
+
+/* Paragraph spacing */
+p {
+  margin: 0;
+  padding: 6px 0;
+}
